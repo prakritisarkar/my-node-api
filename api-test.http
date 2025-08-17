@@ -1,0 +1,39 @@
+### Test if server is running
+GET http://localhost:3000/
+
+### Add a User
+POST http://localhost:3000/add-user
+Content-Type: application/json
+
+{
+  "name": "Prakriti",
+  "email": "prakriti@example.com"
+}
+
+### Create a Group
+POST http://localhost:3000/create-group
+Content-Type: application/json
+
+{
+  "name": "Trip Friends",
+  "members": ["John Doe", "Jane Smith"]
+}
+
+### Get All Groups
+GET http://localhost:3000/get-groups
+
+### Add an Expense
+POST http://localhost:3000/add-expense
+Content-Type: application/json
+
+{
+  "groupId": "68a0d91edce784e7206de2ce",
+  "amount": 100,
+  "paidBy": "John Doe",
+  "description": "Dinner"
+}
+
+
+### Get Expenses of a Group
+GET http://localhost:3000/get-expenses/68a0d91edce784e7206de2ce
+
